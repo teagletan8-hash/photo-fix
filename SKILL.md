@@ -6,7 +6,7 @@ description: "修图与去水印（口头亦称「修图去水印 skill」）。
 description_zh: "拍歪、光线不匀的打卡照一键修净并加日期角标；AI 生成图点名擦水印，不误伤署名。"
 description_en: "One-click cleanup for skewed, unevenly lit check-in photos, plus targeted watermark erasing that keeps your signature."
 version: 1.0.0
-author: "<填写发布者名称>"
+author: "Yige"
 examples_zh: ["把这张手写打卡照裁正、调匀光线，打上今天的日期角标", "只去掉右下角豆包 AI 生成水印，保留上方我的署名", "用修图去水印 skill 处理这张图", "先去水印，再把这张拍歪的纸拉正加标签"]
 examples_en: ["Straighten this handwritten check-in photo, even out lighting and add today's date badge", "Remove only the bottom-right AI-generated watermark and keep my signature", "Process this image with the photo fix skill", "Erase the watermark first, then straighten the paper and add a dated badge"]
 agent_created: true
