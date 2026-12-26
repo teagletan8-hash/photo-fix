@@ -1,6 +1,12 @@
 # -*- coding: utf-8 -*-
 """从仓库源码生成 WorkBuddy 可导入的 photo-fix.zip。
-兼容根目录散放与标准 photo-fix/ 两种布局。"""
+
+兼容两种布局：
+1) 标准结构：photo-fix/SKILL.md、photo-fix/scripts/photo_cleanup.py、photo-fix/references/presets.md
+2) 根目录散放：SKILL.md、photo_cleanup.py、presets.md（GitHub 网页逐文件上传时的常见结果）
+
+输出统一为顶层 photo-fix/ 目录的 zip，条目顺序与官方打包一致。
+"""
 import hashlib
 import os
 import zipfile
@@ -46,5 +52,5 @@ def main():
     print("结构自检:", "通过" if names == expect else "异常 " + str(names))
 
 
-if __name__ == "__&#8203;main__":
+if __name__ == "__main__":
     main()
