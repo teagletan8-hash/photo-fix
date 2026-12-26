@@ -288,7 +288,7 @@ def main():
     ap.add_argument("--badge", action="store_true", help="是否加打卡角标")
     ap.add_argument("--date", default="TODAY", help="角标日期，默认当天 YYYY-MM-DD；传空字符串则不加日期")
     ap.add_argument("--badge-style", default="blue_sticker", choices=BADGE_VARIANTS,
-                    help="角标风格/配色（默认希望蓝贴纸对勾款：伊哥 2026-12-26 定稿）")
+                    help="角标风格/配色（默认希望蓝贴纸对勾款：宝蓝→深蓝渐变+白色对勾，寓意希望与完成）")
     ap.add_argument("--even-light", action="store_true", help="修正拍照光线不均（照度场归一化）")
     ap.add_argument("--raw", action="store_true", help="另存拉正未增强版用于对比")
     ap.add_argument("--no-crop", action="store_true", help="跳过旋转/纸张校正，直接处理输入图")
